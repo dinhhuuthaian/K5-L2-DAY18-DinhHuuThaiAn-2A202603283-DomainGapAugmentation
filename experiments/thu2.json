@@ -1,0 +1,10 @@
+{
+  "note": "Giảm còn 100 ảnh synthetic để kiểm tra tỷ lệ ảnh thật và synthetic phù hợp hơn.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
